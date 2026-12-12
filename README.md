@@ -6,8 +6,9 @@ https://modelchat.onrender.com/descargar
 
 ## Android
 
-- **ModelChat v2.0.0** — 28.814.820 bytes
-- SHA-256: `c1a655ea264b2d542a4f17398dc4f4f7ef697c95219aab21cf87a4b6bc2e42a9`
+- **ModelChat v2.0.1** — 28.814.896 bytes
+- SHA-256: `fa8f6dba8abb30ec7d39b9237b3c0ad93047cf9fe976e3b86de51f1405026356`
+- Contador de personas conectadas arriba en la página y en la app.
 - Cuentas de usuario: registro con correo/contraseña y Google, e historial sincronizado.
 - Descarga: ver la sección **Releases** de este repositorio.
 - Instalación: Android pedirá autorizar la instalación fuera de Google Play la

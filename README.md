@@ -4,19 +4,32 @@ Repositorio público solo para descargar las aplicaciones oficiales de **ModelCh
 La página oficial es https://modelchat.onrender.com y las descargas están en
 https://modelchat.onrender.com/descargar
 
+ModelChat tiene un solo modelo inteligente, **ModelChat AI**, que se adapta
+solo a cada tarea. Diseño de vidrio esmerilado y aviso con la mascota cuando
+haya una versión nueva.
+
 ## Android
 
-- **ModelChat v2.0.1** — 28.814.896 bytes
-- SHA-256: `fa8f6dba8abb30ec7d39b9237b3c0ad93047cf9fe976e3b86de51f1405026356`
-- Contador de personas conectadas arriba en la página y en la app.
-- Cuentas de usuario: registro con correo/contraseña y Google, e historial sincronizado.
+- **ModelChat v2.3.0** — 28.810.884 bytes
+- SHA-256: `ec34ce0676cdc5f2c12ce45b16cfc2849e212f094814d93af7f469e0728fd811`
 - Descarga: ver la sección **Releases** de este repositorio.
 - Instalación: Android pedirá autorizar la instalación fuera de Google Play la
-  primera vez. La app avisa sola cuando hay una versión nueva y verifica la
-  huella SHA-256 antes de instalar.
+  primera vez. La app avisa sola cuando hay una versión nueva —la mascota
+  muestra una burbuja de pensamiento— y verifica la huella SHA-256 antes de
+  instalar.
 
 ## Windows
 
-- **ModelChat para Windows v1.0.1** — 81.950.434 bytes
-- SHA-256: `6d0ab9d7fada022f5426d0c969ec5fa8a9d5822c2a938ae013a301834ca4db1e`
+- **ModelChat para Windows v1.1.0** — 81.953.946 bytes
+- SHA-256: `7c6390f64369fce4e4974c0436500629e082d233dc43f9de0d4fe8b308ec1077`
 - Descarga: ver la sección **Releases** de este repositorio.
+- Instalación: el instalador aún no tiene firma comercial, así que Windows
+  SmartScreen puede mostrar un aviso; elige «Más información» → «Ejecutar de
+  todas formas» solo si descargaste el archivo desde aquí o desde la página
+  oficial. La app avisa sola cuando hay una versión nueva.
+
+## Seguridad
+
+Descarga ModelChat solo desde este repositorio o desde la página oficial.
+Puedes comprobar que el archivo es auténtico comparando su SHA-256 con el
+publicado arriba. Este repositorio no contiene código fuente ni claves.
